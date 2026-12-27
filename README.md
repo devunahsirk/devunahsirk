@@ -1,18 +1,5 @@
 ![Frame 1](https://github.com/devunahsirk/devunahsirk/assets/100826392/ea3968b2-a205-40a8-90af-1d8e2dff357f)
 
-
-![coding](https://github.com/devunahsirk/devunahsirk/assets/100826392/a78260ff-938b-4630-98c5-7c5c8733804f)
-
-
-
-
-
-# 💫 About Me:
-<img align="right" width="350" src="https://github.com/devunahsirk/devunahsirk/assets/100826392/088c70c3-ff8a-45be-b4bb-5235f5e5a294">
-🔭 I’m currently working on Web Dev, ML and Robotics<br>👯 I’m looking to collaborate on ML and Web dev based projects<br>🤝 I’m looking for help with Backend & Designing <br>🌱 I’m currently learning Django, Django REST and NLP<br>💬 Ask me about Web Dev, Cloud Computing <br>⚡ Fun fact: It is impossible for most people to lick their own elbow.
-
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/krishanudeb7896) 
 
